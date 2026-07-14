@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact page for Yuritopia" />
+    <title>Yuritopia | Contact</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#FFF7FB] text-[#3B1F2B]">
+
+    <!-- Header -->
+    <header class="bg-[#A30262] text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold tracking-wide">
+                Yuritopia
+            </a>
+
+            <button id="menuToggle" class="md:hidden text-3xl leading-none" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="hidden md:flex items-center gap-8 text-base font-medium">
+                <a href="index.html" class="hover:text-[#FFD6E7] transition">Home</a>
+                <a href="monthlypicks.html" class="hover:text-[#FFD6E7] transition">Monthly Picks</a>
+                <a href="contact.html" class="text-[#FFD6E7]">Contact</a>
+            </nav>
+        </div>
+
+        <nav id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 font-medium">
+            <a href="index.html" class="block hover:text-[#FFD6E7] transition">Home</a>
+            <a href="monthlypicks.html" class="block hover:text-[#FFD6E7] transition">Monthly Picks</a>
+            <a href="contact.html" class="block text-[#FFD6E7]">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <section class="bg-gradient-to-r from-[#D52D00] via-[#D162A4] to-[#A30262] text-white">
+        <div class="max-w-6xl mx-auto px-6 py-20 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                Contact Us
+            </h1>
+            <p class="text-lg md:text-xl text-[#FFF1F7] max-w-2xl mx-auto">
+                Send a message using the form below. We value your feedback and will get back to you as soon as possible.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <main class="max-w-3xl mx-auto px-6 py-16">
+        <section class="bg-white rounded-2xl shadow-lg p-8 border border-[#F2C6DA]">
+            <h2 class="text-3xl font-bold text-[#7A1E4D] mb-6 text-center">
+                Get in Touch
+            </h2>
+
+            <form id="contactForm" novalidate class="space-y-5">
+                <div>
+                    <label for="name" class="block mb-2 font-semibold text-[#5C374A]">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        class="w-full rounded-lg border border-[#E2B8CB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#D162A4]"
+                    />
+                    <small id="nameError" class="text-red-600 block mt-1"></small>
+                </div>
+
+                <div>
+                    <label for="email" class="block mb-2 font-semibold text-[#5C374A]">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        class="w-full rounded-lg border border-[#E2B8CB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#D162A4]"
+                    />
+                    <small id="emailError" class="text-red-600 block mt-1"></small>
+                </div>
+
+                <div>
+                    <label for="message" class="block mb-2 font-semibold text-[#5C374A]">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message"
+                        class="w-full rounded-lg border border-[#E2B8CB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#D162A4]"
+                    ></textarea>
+                    <small id="messageError" class="text-red-600 block mt-1"></small>
+                </div>
+
+                <button
+                    type="submit"
+                    class="w-full bg-[#A30262] hover:bg-[#7A1E4D] text-white font-semibold px-6 py-3 rounded-lg shadow transition"
+                >
+                    Send Message
+                </button>
+
+                <p id="formSuccess" class="text-green-700 font-semibold text-center mt-3"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#4A1832] text-[#FFE4F0] mt-10">
+        <div class="max-w-6xl mx-auto px-6 py-6 text-center">
+            <p>&copy; 2026 Yuritopia. All rights reserved. </p>
+            <p class="text-sm mt-2 opacity-80">
+             This website is not affiliated with Bahaghari Center or any other organization. All content is for educational and informational purposes only.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

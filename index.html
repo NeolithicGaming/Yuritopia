@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Yuritopia is a website for celebrating the yuri genre in every medium">
+    <title>Yuritopia | Home</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+<header class="bg-[#A30262] text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="text-2xl font-bold tracking-wide">
+            Yuritopia
+        </a>
+
+        <button id="menuToggle" class="md:hidden text-3xl leading-none" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="hidden md:flex items-center gap-8 text-base font-medium">
+            <a href="index.html" class="text-[#FFD6E7]">Home</a>
+            <a href="monthlypicks.html" class="hover:text-[#FFD6E7] transition">Monthly Picks</a>
+            <a href="contact.html" class="hover:text-[#FFD6E7] transition">Contact</a>
+        </nav>
+    </div>
+
+    <nav id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 font-medium">
+        <a href="index.html" class="block text-[#FFD6E7]">Home</a>
+        <a href="monthlypicks.html" class="block hover:text-[#FFD6E7] transition">Monthly Picks</a>
+        <a href="contact.html" class="block hover:text-[#FFD6E7] transition">Contact</a>
+    </nav>
+</header>
+
+    <!-- Welcome Greeting block -->
+    <section class="bg-gradient-to-r from-[#D52D00] via-[#D162A4] to-[#A30262] text-white">
+
+        <div class="max-w-6xl mx-auto px-6 py-24 text-center">
+
+            <p
+                id="greeting"
+                class="text-yellow-300 text-xl font-semibold mb-2">
+            </p>
+
+            <h2 class="text-5xl font-bold mb-6">
+                Welcome to Yuritopia
+            </h2>
+
+            <p class="text-lg max-w-2xl mx-auto">
+                This website focuses on everything Yuri: Toxic, Doomed, Classical, Wholesome and more!
+            </p>
+
+            <p
+                id="currentDate"
+                class="mt-6 text-yellow-200">
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Different types of Yuri (block) -->
+    <main class="max-w-6xl mx-auto px-6 py-16">
+
+        <section>
+
+            <h2 class="text-3xl font-bold text-center mb-10">
+                Yuri to explore!
+            </h2>
+
+            <div class="grid gap-8 md:grid-cols-3">
+
+                <article class="bg-white rounded-xl shadow-lg p-6">
+
+                    <img
+                        src="YuriVN.jpg"
+                        alt="Yuri Visual Novel Kindred Spirits on the Roof cover art"
+                        class="rounded-lg mb-4 h-48 w-full object-cover">
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Yuri Visual Novels!
+                    </h3>
+
+                    <p>
+                        Explore a collection of captivating Yuri visual novels with unique storytelling and characters.
+                    </p>
+
+                </article>
+
+                <article class="bg-white rounded-xl shadow-lg p-6">
+
+                    <img
+                        src="YuriAnime.jpg"
+                        alt="Yuri Anime Bloom Into You cover art"
+                        class="rounded-lg mb-4 h-48 w-full object-cover">
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Yuri Anime!
+                    </h3>
+
+                    <p>
+                        Discover a curated list of Yuri anime series and films, featuring diverse genres and themes. 
+                    </p>
+
+                </article>
+
+                <article class="bg-white rounded-xl shadow-lg p-6">
+
+                    <img
+                        src="YuriGame.jpg"
+                        alt="Yuri Game Blue Reflection Second Light cover art"
+                        class="rounded-lg mb-4 h-48 w-full object-cover">
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Yuri themed games!
+                    </h3>
+
+                    <p>
+                        Play a variety of Yuri-themed games, from dating sims to interactive stories. Jump in and immerse yourself in the genre.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Bahaghari Section -->
+<section class="py-16 bg-[#FFF0F7]">
+    <div class="max-w-6xl mx-auto px-6">
+        <div class="bg-white rounded-2xl shadow-lg p-10 border border-[#F2C6DA]">
+
+            <h2 class="text-3xl font-bold text-[#7A1E4D] mb-4 text-center">
+                Supporting the LGBT in the Philippines
+            </h2>
+
+            <p class="text-[#5C374A] text-center max-w-3xl mx-auto mb-8">
+                The Philippines being a conservative country is no safe haven for LGBT individuals in this country. Yuritopia believes that everyone deserves to be accepted and loved for who they are. 
+                We support the LGBT community in the Philippines and encourage everyone to do the same. As Pride Month comes to an end, we want to emphasize the importance of supporting organizations that provide 
+                resources and support for the LGBT community. One such organization in the Philippines is the Bahaghari Center
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+
+                <div>
+                    <img
+                        src="https://bahagharicenter.org/wp-content/uploads/2024/02/Bahaghari-Center.png"
+                        alt="Bahaghari Center logo"
+                        class="rounded-lg w-full bg-white p-6"
+                    >
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-semibold text-[#A30262] mb-4">
+                        Why It Matters
+                    </h3>
+
+                    <ul class="list-disc list-inside space-y-3 text-[#5C374A]">
+                        <li>Provides free crisis support for LGBTQ youth.</li>
+                        <li>Offers suicide prevention and mental health resources.</li>
+                        <li>Promotes acceptance, inclusion, and education of LGBT issues.</li>
+                        <li>Works to create safer communities for LGBT individuals.</li>
+                    </ul>
+
+                    <a
+                        href="https://bahagharicenter.org/our-story/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-block mt-8 bg-[#A30262] hover:bg-[#7A1E4D] text-white px-6 py-3 rounded-lg transition"
+                    >
+                        Visit Bahaghari Center
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#4A1832] text-[#FFE4F0] mt-10">
+    <div class="max-w-6xl mx-auto px-6 py-6 text-center">
+        <p>&copy; 2026 Yuritopia. All rights reserved. </p>
+            
+           <p class="text-sm mt-2 opacity-80">
+               This website is not affiliated with Bahaghari Center or any other organization. All content is for educational and informational purposes only.
+            </p>
+    </div>
+</footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
